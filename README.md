@@ -1,7 +1,7 @@
 Hi 👋 My name is Seyha Yoeun
 ============================
 
-Web Development
+Software Engineer
 ---------------
 
 I've have been learning code for 2y, I wanna be a good youth and a strong resource path of my country.
